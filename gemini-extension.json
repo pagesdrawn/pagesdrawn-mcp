@@ -1,0 +1,11 @@
+{
+  "name": "pagesdrawn-mcp",
+  "version": "0.1.0",
+  "description": "Consistent-character AI comic and KDP storybook studio with vector bubbles and video export.",
+  "mcpServers": {
+    "pagesdrawn": {
+      "type": "http",
+      "url": "https://pagesdrawn.com/mcp"
+    }
+  }
+}

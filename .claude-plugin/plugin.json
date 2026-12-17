@@ -1,0 +1,24 @@
+{
+  "name": "pagesdrawn-mcp",
+  "version": "0.1.0",
+  "description": "Consistent-character AI comic and KDP storybook studio with vector bubbles and video export.",
+  "author": {
+    "name": "PagesDrawn",
+    "url": "https://pagesdrawn.com"
+  },
+  "homepage": "https://pagesdrawn.com/docs/mcp",
+  "repository": "https://github.com/pagesdrawn/pagesdrawn-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "pagesdrawn",
+    "skills",
+    "claude-code",
+    "cursor"
+  ],
+  "skills": [
+    "./skills"
+  ],
+  "mcpServers": "./.mcp.json"
+}

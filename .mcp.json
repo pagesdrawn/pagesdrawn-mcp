@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pagesdrawn": {
+      "type": "http",
+      "url": "https://pagesdrawn.com/mcp"
+    }
+  }
+}
